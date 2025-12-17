@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home Page</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:opsz,wght@6..144,1..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- NAV -->
+    <nav class="navigazione">
+        <button class="bottone-nav attivo" onclick="mostraPagina('home', this)">Home Page</button>
+        <button class="bottone-nav" onclick="mostraPagina('immagini', this)">Lista Immagini</button>
+        <button class="bottone-nav" onclick="mostraPagina('tabella', this)">Crea Tabella</button>
+    </nav>
+    <!-- HOME PAGE -->
+    <div id="home" class="pagina">
+        <div class="contenitore">
+            <aside class="laterale">
+                <h3>Azioni rapide</h3>
+            </aside>
+            <main class="principale">
+                <h1 class="titolo-home">Benvenuto</h1>
+            </main>
+        </div>
+    </div>
+    <!-- LISTA IMMAGINI -->
+    <div id="immagini" class="pagina nascosto">
+        <div class="contenitore">
+            <aside class="laterale">
+                <h3>Azioni rapide</h3>
+                <button class="bottone-laterale" onclick="mostraImmagini(true)">Show image</button>
+                <button class="bottone-laterale" onclick="mostraImmagini(false)">Hide Image</button>
+            </aside>
+            <main class="principale">
+                <div class="contenitore-immagine">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=800&h=600&fit=crop"
+                        alt="Spazio Moderno">
+                    <div class="didascalia">Spazio Moderno</div>
+                </div>
+                <div class="contenitore-immagine">
+                    <img src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=800&h=600&fit=crop"
+                        alt="Collaborazione">
+                    <div class="didascalia">Collaborazione</div>
+                </div>
+                <div class="contenitore-immagine">
+                    <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&h=600&fit=crop"
+                        alt="Innovazione">
+                    <div class="didascalia">Innovazione</div>
+                </div>
+            </main>
+        </div>
+    </div>
+    <!-- CREA TABELLA -->
+    <div id="tabella" class="pagina nascosto">
+        <div class="contenitore">
+            <aside class="laterale">
+                <h3>Azioni rapide</h3>
+                <button class="bottone-laterale" onclick="riempiTabella()">Riempi Tab</button>
+                <button class="bottone-laterale" onclick="svuotaTabella()">Svuota Tab</button>
+            </aside>
+            <main class="principale">
+                <div class="wrapper-tabella">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Colonna 1</th>
+                                <th>Colonna 2</th>
+                                <th>Colonna 3</th>
+                                <th>Colonna 4</th>
+                            </tr>
+                        </thead>
+                        <tbody id="corpo-tabella">
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                            <tr>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                                <td></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </main>
+        </div>
+    </div>
+    <!-- FOOTER -->
+    <footer class="footer">
+        <address class="indirizzo">Via Don Giuseppe Bedetti, 26, 40129 Bologna BO</address>
+        <div class="icone-social">
+            <a href="#" aria-label="Facebook">
+                <img src="https://img.icons8.com/?size=35&id=pYo8sEXj9rYs&format=png&color=555555" alt="facebook">
+            </a>
+            <a href="#" aria-label="Instagram">
+                <img src="https://img.icons8.com/?size=35&id=Q9takPniPZr5&format=png&color=555555" alt="Instagram">
+            </a>
+            <a href="#" aria-label="Twitter">
+                <img src="https://img.icons8.com/?size=35&id=6uFV3TQKCQid&format=png&color=555555" alt="Twitter">
+            </a>
+        </div>
+    </footer>
+</body>
+</html>

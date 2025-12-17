@@ -1,0 +1,168 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Google Sans Flex", sans-serif;
+    background: #f5f5f5;
+    color: #333;
+}
+
+.navigazione {
+    background: #fff;
+    padding: 20px 40px;
+}
+
+.bottone-nav {
+    background: #fff;
+    border: 1px solid #ddd;
+    padding: 12px 24px;
+    margin-right: 8px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.bottone-nav:hover {
+    background: #f0f0f0;
+}
+
+.bottone-nav.attivo {
+    background: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+.contenitore {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.laterale {
+    width: 25%;
+    background: #55555536;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+.laterale h3 {
+    font-size: 16px;
+    margin-bottom: 20px;
+    color: #555;
+}
+
+.bottone-laterale {
+    width: 100%;
+    background: #333;
+    color: #fff;
+    border: none;
+    padding: 14px;
+    margin-bottom: 10px;
+    font-size: 14px;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: all 0.2s;
+}
+
+.bottone-laterale:hover {
+    background: #555;
+}
+
+.principale {
+    flex: 1;
+    background: #fff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+.footer {
+    background: #fff;
+    padding: 30px 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 -2px 10px rgba(0, 0, 0, 0.3);
+}
+
+.indirizzo {
+    color: #666;
+    font-size: 14px;
+}
+
+.icone-social {
+    display: flex;
+    gap: 10px;
+}
+
+
+.titolo-home {
+    font-size: 48px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 16px;
+}
+
+.contenitore-immagine {
+    margin-bottom: 30px;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+}
+
+.contenitore-immagine img {
+    width: 100%;
+    height: 300px;
+    display: block;
+    object-fit: cover;
+}
+
+.didascalia {
+    background: #333;
+    color: #fff;
+    padding: 16px 20px;
+    font-size: 15px;
+}
+
+.nascosto {
+    display: none;
+}
+
+.wrapper-tabella {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+}
+
+table {
+    width: 100%;
+}
+
+th,
+td {
+    padding: 18px 20px;
+    text-align: left;
+    border-bottom: 1px solid #eee;
+}
+
+th {
+    background: #333;
+    color: #fff;
+    font-size: 13px;
+    text-transform: uppercase;
+}
+
+td {
+    background: #fff;
+    color: #555;
+}
+
+tr:last-child td {
+    border-bottom: none;
+}
